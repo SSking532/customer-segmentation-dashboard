@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,AnnualIncome,SpendingScore,PurchaseFrequency,PreferredCategory
+1,25,F,35000,78,12,Fashion
+2,40,M,60000,45,6,Electronics
+3,31,F,42000,65,9,Groceries
+4,52,M,80000,30,3,Furniture
+5,28,F,50000,82,15,Fashion
+6,36,M,45000,55,7,Groceries
+7,47,F,70000,40,4,Electronics
+8,23,M,32000,90,18,Fashion
+9,55,F,85000,25,2,Furniture
+10,30,M,40000,70,10,Groceries
